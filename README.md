@@ -59,13 +59,3 @@ It provides secure user authentication (including multi-factor authentication), 
 - **Non-Functional Requirements**:  
   - Security, performance, usability, reliability, scalability, maintainability  
  
-
----
-
-## 🚀 How to Use
-1. Open the reports for full documentation:
-   - [Final Report](./Final%20Report%20(2).pdf)  
-   - [UIUX Report](./UIUX(SWE)%20Report.pdf)  
-
-2. Explore design, requirements, and project workflow.  
-3. Future work includes implementing the backend with APIs and a live deployment.
